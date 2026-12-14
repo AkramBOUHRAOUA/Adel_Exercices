@@ -1,16 +1,16 @@
-# Java OOP Exercises (tutoring)
+# Java exercises from tutoring
 
-Object-oriented programming exercises in Java that I wrote and solved while **tutoring** a fellow student. They are grouped by session date.
+Object-oriented programming exercises in Java that I wrote and solved while tutoring a fellow student. Each folder is one session.
 
-| Session | Exercises |
-|---|---|
-| `3mars` | Arrays: maximum of a list, finding the single number that appears once |
-| `14avril` | **Inheritance and polymorphism**: vehicles (`Car`, `Bicycle`), bank accounts (`SavingsAccount`, `CheckingAccount`), constructors and polymorphism |
-| `21avril` | Pagination helper, **semantic version manager** (major/minor/patch + rollback), `Fraction` arithmetic, dihedral group D4 transformations |
-| `5mai` | Shiritori word game, coin machine (making change) |
-| `TP6` | Restaurant table booking |
+- `3mars`: arrays, like finding the maximum of a list or the one number that appears only once
+- `14avril`: inheritance and polymorphism with vehicles (`Car`, `Bicycle`) and bank accounts (`SavingsAccount`, `CheckingAccount`)
+- `21avril`: a pagination helper, a version manager (major, minor and patch numbers, with rollback), `Fraction` arithmetic and the symmetries of a square (the dihedral group D4)
+- `5mai`: a shiritori word game and a coin machine that gives change
+- `TP6`: booking tables in a restaurant
 
-## Run an exercise
+The `Exo*.py` files at the root are older Python warm-ups, like adding two binary numbers given as strings or merging two sorted arrays.
+
+To run one:
 
 ```bash
 cd 21avril/exo2
